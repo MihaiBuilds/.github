@@ -12,7 +12,7 @@ docker pull ghcr.io/mihaibuilds/memory-vault:latest
 
 ## Retired
 
-**[The Brain](https://github.com/MihaiBuilds/the-brain)** — retired RETIREMENT-DATE. It is moving into [Memory Vault](https://github.com/MihaiBuilds/memory-vault).
+**[The Brain](https://github.com/MihaiBuilds/the-brain)** — retired RETIREMENT-DATE. Its scheduler is moving into [Memory Vault](https://github.com/MihaiBuilds/memory-vault).
 
 ## Principles
 
